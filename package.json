@@ -1,0 +1,13 @@
+{
+  "name": "leo-athugalpura-christmas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check netlify/functions/wishes.mjs && node --check lib/wishes.mjs",
+    "test": "node --test tests/wishes.test.mjs"
+  },
+  "dependencies": {
+    "@netlify/blobs": "11.1.15"
+  }
+}
